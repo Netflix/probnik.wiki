@@ -1,7 +1,7 @@
-# What is Probnik?
+## What is Probnik?
 
-# Architecture
+## Architecture
 
-# Use cases
+## Use cases
 
 
