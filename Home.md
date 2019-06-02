@@ -1,5 +1,5 @@
 ## What is Probnik?
-Probnik is a simple but powerful measurement framework, allowing you to compare various alternatives for you network configuration from your clients. It is easy to integrate into your application, performs tests in the background, sending a summary for analysis upon completion.
+Probnik is a simple but powerful measurement framework, allowing you to compare various alternatives for your network configuration from your clients. It is easy to integrate into your application, performs tests in the background, sending a summary for analysis upon completion.
 
 Probnik is NOT an "out-of-the-box" solution. The project focuses on execution of tests against the given scenario, expecting a user to provide test recipe and collect results using their existing infrastructure. When set up correctly and coupled with a proper data analytics system it provides powerful insights on potential improvements of network communications in your app.
 
