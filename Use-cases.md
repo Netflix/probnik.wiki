@@ -5,6 +5,7 @@ Below is a list of currently known use cases, with brief explanation.
 ### Performance
 #### Comparing client HTTP(s) request latencies against several server locations.
 **Objective**: find a server location(s) with lowest time to transfer specific HTTP(s) payload to clients.
+
 **Recipe**: <link>
 **Targets**: HTTP(s) endpoint deployed on each location being tested. DNS is used to steer each target to a desired server location.
 **Diff**: server location. DNS is used to steer each target to a desired server location.
