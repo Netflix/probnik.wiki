@@ -1,6 +1,5 @@
 * [Home](https://github.com/Netflix/Probnik/wiki)
 * [Quick Start](https://github.com/Netflix/probnik/wiki/Quick-Start)
-* [Terminology](https://github.com/Netflix/Vizceral/wiki/How-to-Use)
 * [Use cases](https://github.com/Netflix/probnik/wiki/Use-cases)
 * [Test recipes](https://github.com/Netflix/probnik/wiki/recipes)
 * [Contributing](https://github.com/Netflix/probnik/wiki/Contributing-to-Probnik)
