@@ -7,7 +7,7 @@ Probnik is NOT an "out-of-the-box" solution. It focuses on execution of tests ag
 Probnik was initially built at Netflix, where a team tasked with improving performance of network requests needed a way to compare performance for current and potential infrastructure. Over time, use cases grew from latency optimization to availability monitoring, traffic modeling and prototyping of various configurations in our client request path.
 
 ## Architecture
-![Architecture diagram ](https://doc-0o-3g-docs.googleusercontent.com/docs/securesc/eboth21tlof8dd2s6gtrkds3k8k36rr3/4rs5pldardlnj8vupevbagi1g3jd28id/1559592000000/01911657958767862391/18422569576582113642/1xc9tRW_JcJalm9nRIwz9R2JPdO-b5WXL?e=view&nonce=irboadig4lj46&user=18422569576582113642&hash=ku8g0jdpdpgnomjgo73c6d41i3rqr5ud)
+![Architecture diagram](https://github.com/Netflix/probnik/raw/master/resources/components.png)
 
 ### Probe
 Probe is a sidecar agent, intended to be deployed as part of your client application. It's goal is to execute a series of "probes" (tests) according to a given test recipe, and report results to a caller.
