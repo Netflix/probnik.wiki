@@ -33,7 +33,7 @@ Below is a list of currently known use cases, with brief explanation.
 
 #### TCP settings comparison.
 * **Objective**: compare latency impact of different TCP configurations.
-* **Recipe**: <link>
+* **Recipe**: [http_get](https://github.com/Netflix/probnik/wiki/Recipes#http_get)
 * **Targets**: HTTP(s) endpoint deployed on your server(s). If not being able to control TCP configuration on HTTP hostname, HTTP(s) endpoints deployed on identical server(s), configured with a different TCP stack.
 * **Diff**: TCP configuration per target. Unique hostname per target, with DNS being used to steer each target to your  server. Server is configured with a specific TCP parameters (e.g. congestion control, initial congestion window) per hostname.
 * **Metric comparison**: report.ttfb, report.duration for each target.
