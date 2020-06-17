@@ -23,7 +23,7 @@ Test targets is a subject being tested. Depending on a test case, it could diffe
 TODO: see list of supported test recipes and expected format of test targets.
 
 ### Analytics
-One a Probe completes execution of a test recipe, it provides Probe Report to a caller. In a typical scenario, a client would then send the test report to an analytics system for analysis.
+Once a Probe completes execution of a test recipe, it provides Probe Report to a caller. In a typical scenario, a client would then send the test report to an analytics system for analysis.
 
 Probnik does not impose any requirements and does not provide implementation of analytics tools.
 
